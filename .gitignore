@@ -1,0 +1,112 @@
+# Movie Streaming Platform - .gitignore
+
+# Environment and configuration
+includes/config.php
+.env
+.env.local
+.env.production
+
+# Logs and cache
+logs/
+cache/
+*.log
+*.tmp
+
+# Database files
+*.sql.bak
+*.dump
+database/backups/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# PHP temporary files
+*.tmp
+*.temp
+*.cache
+/tmp/
+/temp/
+
+# Composer dependencies (if used)
+composer.phar
+/vendor/
+
+# Node.js (if used for frontend assets)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build outputs
+/dist/
+/build/
+/assets/dist/
+
+# Upload directories
+assets/uploads/
+assets/images/user/
+*.upload
+
+# API keys and secrets
+secrets/
+keys/
+certificates/
+
+# Backup files
+*.backup
+*.bak
+backup_*.sql
+
+# System files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Server specific
+.htaccess.backup
+nginx.conf.backup
+apache.conf.backup
+
+# Testing
+/tests/logs/
+/tests/cache/
+phpunit.xml
+.coverage
+
+# Development tools
+.phpstorm.meta.php
+.phpstorm.external.php
+.phpunit.result.cache
+
+# Package files
+*.tar.gz
+*.zip
+*.rar
+
+# Security
+/private/
+/secure/
+ssl/
+
+# Maintenance
+maintenance.html
+maintenance.lock
+
+# Error logs
+error_log
+errors.log
+app_errors.log
+
+# Access logs
+access_log
+access_log.*
